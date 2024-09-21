@@ -30,6 +30,8 @@ Follow these Step for The CLI Tool
 - `lxml` - A fast XML and HTML parser.
 - `beautifultable` - For displaying scraped data in a table.
 
+Ollama is integrated with this tool so that data parsing can be done according to your needs!
+
 Install the dependencies using the following command:
 ```bash
 git clone https://github.com/aa-sikkkk/WebScrape.git
